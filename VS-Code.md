@@ -40,7 +40,7 @@ RUN mkdir -p $GRADLE_USER_HOME && \
 	"build": {
 		"dockerfile": "Dockerfile",
 		"args": {
-			"VARIANT": "11"
+			"VARIANT": "17"
 		}
 	},
 	"customizations": {
